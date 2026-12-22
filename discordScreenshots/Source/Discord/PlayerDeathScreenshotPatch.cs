@@ -54,9 +54,9 @@ namespace discordScreenshots.Patches
                 );
 
                 ScreenshotUploadData uploadData = webhook.ProcessScreenshotForUpload(screenshot);
-                string deathMessage = $"**{playerName}** {BepinexConfiguration.GetRandomDeathMessage()}";
+                string deathMessage = $"**{DeathScreenshotName.EscapeMarkdown(playerName)}** {BepinexConfiguration.GetRandomDeathMessage()}";
                 string filename = SimpleDiscordWebhook.CreateScreenshotFilename(
-                    $"{playerName}_death",
+                    $"{DeathScreenshotName.FileStem(playerName)}_death",
                     deathTime,
                     uploadData.Extension
                 );

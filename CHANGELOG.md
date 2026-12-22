@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.9
+
+- Keep the full death screenshot file name when a player name contains quotes or other special characters.
+- Show the original player name as plain text inside the bold Discord message.
+
 ## 1.6.8
 
 - Restore the correct Discord Screenshots image in the README.
